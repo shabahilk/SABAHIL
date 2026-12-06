@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#1E4332"/><stop offset="1" stop-color="#35684D"/></linearGradient></defs>
+  <rect width="400" height="240" rx="16" fill="url(#g2)"/>
+  <path d="M0 50 Q100 85 200 50 T400 50" stroke="#FDE68A" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <circle cx="70" cy="64" r="6" fill="#FDE68A"/><circle cx="135" cy="66" r="6" fill="#FDE68A"/><circle cx="200" cy="50" r="6" fill="#FDE68A"/><circle cx="265" cy="36" r="6" fill="#FDE68A"/><circle cx="330" cy="62" r="6" fill="#FDE68A"/>
+  <circle cx="115" cy="145" r="28" fill="#D9F0E3" opacity="0.22" stroke="#A7DFC0"/>
+  <circle cx="285" cy="145" r="28" fill="#D9F0E3" opacity="0.22" stroke="#A7DFC0"/>
+  <rect x="178" y="112" width="44" height="58" rx="22" fill="#86EFAC" opacity="0.35"/>
+  <text x="200" y="216" text-anchor="middle" fill="#F0FDF4" font-family="sans-serif" font-size="14" font-weight="600">OUTDOOR GARDEN</text>
+</svg>
